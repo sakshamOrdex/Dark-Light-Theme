@@ -42,16 +42,34 @@ class _Myhome extends State<Home> {
     return Scaffold(
       body: Center(
         child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Icon(
-              isOn ? Icons.lightbulb : Icons.lightbulb_outline,
-              size: 100,
+              isOn ? Icons.lightbulb : Icons.lightbulb,
+              size: 200,
               color: isOn ? Colors.yellow : Colors.grey,
             ),
             SizedBox(height: 30),
-            ElevatedButton(child: Text("On"), onPressed: onPress),
+            SizedBox(
+              height: 50,
+              width: 100,
+              child: ElevatedButton(
+                  child: Text(
+                    "On",
+                    style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+                  ),
+                  onPressed: onPress),
+            ),
             SizedBox(height: 30),
-            ElevatedButton(child: Text("Off"), onPressed: offPress),
+            SizedBox(
+              height: 50,
+              width: 100,
+              child: ElevatedButton(
+                  child: Text("Off",
+                      style:
+                          TextStyle(fontSize: 22, fontWeight: FontWeight.bold)),
+                  onPressed: offPress),
+            )
           ],
         ),
       ),
